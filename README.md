@@ -1,217 +1,90 @@
-# VT Compass
+# HokieCompass
 
-VT Compass is a SwiftUI iOS campus navigation application designed to help students, visitors, and members of the Virginia Tech community find their way around the Blacksburg campus.
-
-Instead of requiring users to interpret a traditional campus map, VT Compass allows a user to select a campus destination and receive simple directional information based on their current location, including distance, estimated walking time, and a live compass pointing toward the destination.
-
-## Team Members
-
-| Team Member | Email |
-|---|---|
-| Sandhya Bontu | bsandhya17@vt.edu |
-| Henry Doan | hdoan05@vt.edu |
-| TyKhori Cabiness | khori@vt.edu |
-
-## Project Overview
-
-Virginia Tech's campus contains many academic buildings, residence halls, dining facilities, athletic facilities, student-life spaces, and landmarks. For students who are new to campus and visitors who are unfamiliar with the area, finding a specific destination can be difficult.
-
-VT Compass addresses this problem by providing a simple campus-focused navigation experience. Users can search or filter campus destinations, select a location, and use their phone's current location and compass heading to determine which direction they should travel.
-
-The application is built entirely with Swift and SwiftUI and uses Apple's CoreLocation framework for location and heading information.
+A native iOS campus navigation app for Virginia Tech, built with SwiftUI and CoreLocation. HokieCompass helps students and visitors find campus buildings, see how far away they are, and orient themselves using a live directional compass.
 
 ## Features
 
-- Search Virginia Tech campus destinations by name, category, descriptor, or supported aliases.
-- Browse and filter campus destinations.
-- View academic buildings, residence halls, dining locations, athletic facilities, and campus landmarks.
-- View destination information and building images when available.
-- Calculate the user's distance from a selected destination.
-- Estimate walking time to the selected destination.
-- Display a live compass arrow pointing toward the destination.
-- Provide directional messages such as whether the destination is ahead or behind the user.
-- Detect when the user has arrived near the selected destination.
-- Save buildings as favorites.
-- Persist favorites between app launches.
-- Handle denied location permissions without crashing.
-- Provide fallback icons when a building image is unavailable.
-- Warn users when a destination's coordinate has not yet been verified.
+- **Explore:** Search and filter campus destinations by name, category, and aliases.
+- **Live compass:** Use the device's location and heading to point toward a selected destination, with directional feedback and nearby-arrival detection.
+- **Distance and walking time:** Calculate straight-line distance and estimate walking time based on an average walking speed.
+- **Building details:** Display destination information, coordinates, and building photos when available.
+- **Favorites:** Save frequently visited destinations locally and retain them across app launches.
+- **Location handling:** Handle denied location permissions, unavailable heading data, missing images, and approximate destination coordinates.
 
-## Technologies Used
+## Technology stack
 
-- Swift
-- SwiftUI
-- CoreLocation
-- UIKit
-- Xcode
-- UserDefaults
+| Technology | Purpose |
+| --- | --- |
+| Swift | Application logic and data models |
+| SwiftUI | Native interfaces and reusable views |
+| CoreLocation | Location updates, device heading, and GPS permissions |
+| UIKit | Supporting iOS integrations |
+| UserDefaults | Local persistence of favorite destinations |
+| Xcode | Development and device testing |
 
+The application runs locally without a backend, external accounts, or third-party dependencies.
 
-## Requirements
+## How navigation works
 
-To build and run VT Compass, you will need:
+1. A user selects a destination from the campus directory.
+2. CoreLocation provides the current location and available device heading.
+3. The navigation logic calculates distance and geographic bearing to the destination.
+4. The difference between the bearing and device heading determines the compass arrow's rotation.
+5. The compass updates as the user moves or rotates the device; angle wraparound is handled to avoid unnecessary full-circle rotations.
 
-- macOS
-- Xcode
+Walking time is an estimate, not a route calculation. The compass points directly toward a destination rather than providing turn-by-turn pedestrian directions.
+
+## Architecture
+
+| Component | Responsibility |
+| --- | --- |
+| `Building.swift`, `BuildingData.swift` | Destination model, categories, coordinates, aliases, and search data |
+| `LocationManager.swift` | Location authorization, position, and heading updates |
+| `LocationMath.swift` | Distance, bearing, angle normalization, and walking-time calculations |
+| `FavoritesManager.swift` | Persistent storage of saved destinations |
+| `ExploreView.swift`, `FavoritesView.swift` | Campus browsing and favorite destinations |
+| `BuildingDetailView.swift`, `CompassView.swift` | Destination information and directional navigation |
+| `BuildingRow.swift`, `BuildingThumbnail.swift`, `Theme.swift` | Reusable interface components and styling |
+| `ContentView.swift`, `VTCompassApp.swift` | App navigation and entry point |
+
+## Getting started
+
+### Requirements
+
+- macOS and Xcode
 - iOS 16 or later
-- An iPhone or iOS Simulator
+- An iOS Simulator or physical iPhone (recommended for compass testing)
 
-A physical iPhone is strongly recommended for testing the live compass because the iOS Simulator does not provide the same magnetometer/heading functionality as a physical device.
+### Setup
 
-## How to Run the Program
+This repository currently contains the Swift source files rather than a complete Xcode project.
 
-### 1. Open or Create the Xcode Project
+1. Clone the repository:
 
-Open the VT Compass Xcode project if the complete project repository is available.
+   ```bash
+   git clone https://github.com/sandhyaprojects2/HokieCompass.git
+   ```
 
-If creating a new Xcode project from the source files:
+2. Create an iOS App project in Xcode using Swift and SwiftUI.
+3. Import the Swift files from this repository. Use `VTCompassApp.swift` as the sole `@main` entry point and remove the generated duplicate app entry point and views as needed.
+4. Under the app target's Info settings, add `NSLocationWhenInUseUsageDescription` with a message explaining why location access is needed.
+5. Optionally add matching building images to `Assets.xcassets`. If an image is missing, the app uses a fallback icon.
+6. Select an iPhone or simulator, configure signing if necessary, and build and run.
 
-1. Open Xcode.
-2. Select **Create a new Xcode project**.
-3. Choose **iOS → App**.
-4. Set the interface to **SwiftUI**.
-5. Set the language to **Swift**.
-6. Add the VT Compass Swift source files to the project.
-7. Make sure **Copy items if needed** is selected when importing the files.
-8. Make sure there is only one Swift file containing the `@main` application entry point.
+### Manual testing
 
-`VTCompassApp.swift` should be used as the application entry point.
+- Search for a building and filter by category.
+- Add a favorite, relaunch the app, and verify it remains saved.
+- Deny location access and confirm the app still displays its browsing interface.
+- On a physical iPhone, select a destination and rotate the device to check compass behavior.
+- Verify approximate coordinate warnings and missing-image fallbacks.
 
-### 2. Configure Location Permission
+## Current limitations and roadmap
 
-VT Compass requires access to the user's location.
+Some coordinates are approximate, and building photos are not bundled in this source-only repository. Straight-line walking-time estimates do not account for sidewalks or obstacles. Live device heading requires a compatible physical device; the simulator does not replicate all magnetometer behavior.
 
-In Xcode:
+Planned improvements include a complete Xcode project, automated navigation tests, a MapKit campus map, pedestrian routing, verified coordinates, and expanded accessibility support.
 
-1. Select the project.
-2. Select the application target.
-3. Open the **Info** tab.
-4. Add the following key:
+## Project background
 
-`NSLocationWhenInUseUsageDescription`
-
-Suggested value:
-
-`VT Compass uses your location to point you toward the building you select.`
-
-Without this permission description, iOS will not correctly request location access and the compass navigation functionality will not work.
-
-### 3. Add Building Images
-
-Building images should be stored in `Assets.xcassets`.
-
-Each image asset should use the same name as the corresponding building's `imageName`/ID in the project data.
-
-If an image cannot be found, VT Compass automatically displays a fallback building/category icon instead of crashing.
-
-### 4. Build the Application
-
-Select an iOS Simulator or connected iPhone from the Xcode device menu.
-
-Then select:
-
-**Product → Build**
-
-or press:
-
-**Command + B**
-
-Resolve any signing configuration requested by Xcode if running the application on a physical device.
-
-### 5. Run the Application
-
-Select:
-
-**Product → Run**
-
-or press:
-
-**Command + R**
-
-When prompted, allow VT Compass to access your location while using the application.
-
-### 6. Testing the Compass
-
-For full compass testing, run VT Compass on a physical iPhone.
-
-Select a destination and slowly rotate the phone. The compass arrow should continue pointing toward the selected destination as the phone changes direction.
-
-The Simulator can still be used to test much of the interface, search functionality, filtering, favorites, and other application behavior, but live heading functionality should be verified on a physical device.
-
-## How Navigation Works
-
-VT Compass combines the user's current geographic position with the stored coordinate of the selected destination.
-
-The application calculates:
-
-1. The straight-line distance between the user and destination.
-2. The geographic bearing from the user's position to the destination.
-3. The difference between that bearing and the phone's current heading.
-4. The rotation required for the on-screen compass arrow.
-
-The application also handles compass-angle wraparound so that crossing north does not cause the arrow to unnecessarily rotate almost an entire circle in the opposite direction.
-
-Walking time is currently estimated using distance and an average walking speed rather than an actual pedestrian route.
-
-## Building Data
-
-Most verified building coordinates are based on Virginia Tech's published building information.
-
-Destinations that do not yet have an authoritative coordinate are explicitly marked as unverified by the application. This allows the app to distinguish verified destination data from approximate locations instead of presenting estimates as exact positions.
-
-## Favorites
-
-Users can tap the heart icon associated with a destination to add or remove it from their favorites.
-
-Favorite building IDs are stored locally using `UserDefaults`, allowing the Favorites tab to persist between application launches.
-
-## Known Limitations
-
-- Some campus destinations do not yet have verified coordinates.
-- Building photographs must be included manually in the application's asset catalog; missing photographs use fallback icons.
-- Walking time is an estimate based on straight-line distance and average walking speed rather than an actual pedestrian route.
-- Live compass heading functionality should be tested on a physical iPhone.
-- The iOS 16 `onChange` implementation used by the project may produce a deprecation warning when building against newer iOS SDKs.
-
-## Future Improvements
-
-Given additional development time, we would like to:
-
-- Add photographs for all supported campus destinations.
-- Verify all remaining approximate destination coordinates.
-- Integrate MapKit for actual pedestrian routes and more accurate walking-time estimates.
-- Add an interactive Virginia Tech campus map.
-- Expand destination categories and campus information.
-- Add additional accessibility and appearance options.
-- Add automated unit tests for bearing, distance, compass rotation, and navigation calculations.
-- Update deprecated APIs for newer versions of iOS.
-- Continue improving the user interface and destination data.
-
-## Project Structure
-
-The project is organized around several main responsibilities:
-
-- `Building.swift` — campus destination model and categories.
-- `BuildingData.swift` — campus destination data, coordinates, aliases, and search.
-- `ExploreView.swift` — destination search, filtering, and browsing.
-- `BuildingRow.swift` / `BuildingThumbnail.swift` — reusable destination list UI.
-- `BuildingDetailView.swift` — destination details, distance, walking time, and compass navigation.
-- `CompassView.swift` — visual compass interface.
-- `LocationManager.swift` — CoreLocation authorization, user location, and device heading.
-- `LocationMath.swift` — distance, bearing, angle normalization, and walking-time calculations.
-- `FavoritesManager.swift` — persistent favorite destinations.
-- `FavoritesView.swift` — saved destinations.
-- `Theme.swift` — shared application colors and styling.
-- `ContentView.swift` — main tab interface.
-- `VTCompassApp.swift` — application entry point and shared environment objects.
-
-## Authors
-
-**Sandhya Bontu**  
-bsandhya17@vt.edu
-
-**Henry Doan**  
-hdoan05@vt.edu
-
-**TyKhori Cabiness**  
-khori@vt.edu
+Originally developed as an academic team project at Virginia Tech with Sandhya Bontu, Henry Doan, and TyKhori Cabiness. This repository is Sandhya Bontu's portfolio edition; the application code was implemented by Sandhya.
