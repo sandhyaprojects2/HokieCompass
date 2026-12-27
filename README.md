@@ -84,7 +84,3 @@ This repository currently contains the Swift source files rather than a complete
 Some coordinates are approximate, and building photos are not bundled in this source-only repository. Straight-line walking-time estimates do not account for sidewalks or obstacles. Live device heading requires a compatible physical device; the simulator does not replicate all magnetometer behavior.
 
 Planned improvements include a complete Xcode project, automated navigation tests, a MapKit campus map, pedestrian routing, verified coordinates, and expanded accessibility support.
-
-## Project background
-
-Originally developed as an academic team project at Virginia Tech with Sandhya Bontu, Henry Doan, and TyKhori Cabiness. This repository is Sandhya Bontu's portfolio edition; the application code was implemented by Sandhya.
