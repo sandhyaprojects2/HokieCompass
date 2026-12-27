@@ -4,6 +4,16 @@ HokieCompass is a native iOS campus navigation application built with Swift, Swi
 
 Search a campus destination, check distance, follow a live geographic compass, or preview an Apple Maps walking route. Save favorite buildings for quick access and customize your distance units and appearance.
 
+## Demo
+
+Watch a demonstration of HokieCompass, including campus
+exploration, interactive map navigation, live compass guidance,
+building information, and favorites.
+
+[![HokieCompass Demo](https://img.youtube.com/vi/p4IFGus9Qao/hqdefault.jpg)](https://youtube.com/shorts/p4IFGus9Qao?feature=share)
+
+[Watch the Demo on YouTube](https://youtube.com/shorts/p4IFGus9Qao?feature=share)
+
 ## Features
 
 - **Home:** shortcuts, nearby destinations, favorites, and recently viewed buildings.
@@ -14,14 +24,6 @@ Search a campus destination, check distance, follow a live geographic compass, o
 - **Settings:** imperial/metric distance units, system/light/dark appearance, location access, history controls, and photo credits.
 - **Campus photography:** 88 full-color photographs covering every campus destination, bundled as local Xcode assets for offline browsing, with source links.
 - **Privacy:** location updates stop when the application enters the background; Apple Maps receives a start and destination coordinate when a user requests a route. No account or custom backend is required.
-
-## Project Disclaimer
-
-HokieCompass was developed as an educational software engineering project and is intended for learning, demonstration, and portfolio purposes only. It is not an official Virginia Tech application and is not affiliated with, endorsed by, or maintained by Virginia Tech.
-
-Campus photographs and other third-party materials belong to their respective copyright holders. Image sources are documented in the photo credits. No ownership or licensing rights over third-party materials are claimed.
-
-The application is not intended for commercial distribution or release on the App Store.
 
 ## Run in Xcode
 
@@ -66,3 +68,11 @@ MapKit route previews require network coverage and a recent usable location. Thi
 
 - [Campus coordinate sources and caveats](Docs/CAMPUS_DATA.md)
 - [Photo credits and licenses](Docs/PHOTO_CREDITS.md)
+
+## Project Disclaimer
+
+HokieCompass was developed as an educational software engineering project and is intended for learning, demonstration, and portfolio purposes only. It is not an official Virginia Tech application and is not affiliated with, endorsed by, or maintained by Virginia Tech.
+
+Campus photographs and other third-party materials belong to their respective copyright holders. Image sources are documented in the photo credits. No ownership or licensing rights over third-party materials are claimed.
+
+The application is not intended for commercial distribution or release on the App Store.
