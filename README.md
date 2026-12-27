@@ -15,6 +15,14 @@ Search a campus destination, check distance, follow a live geographic compass, o
 - **Campus photography:** 88 full-color photographs covering every campus destination, bundled as local Xcode assets for offline browsing, with source links.
 - **Privacy:** location updates stop when the application enters the background; Apple Maps receives a start and destination coordinate when a user requests a route. No account or custom backend is required.
 
+## Project Disclaimer
+
+HokieCompass was developed as an educational software engineering project and is intended for learning, demonstration, and portfolio purposes only. It is not an official Virginia Tech application and is not affiliated with, endorsed by, or maintained by Virginia Tech.
+
+Campus photographs and other third-party materials belong to their respective copyright holders. Image sources are documented in the photo credits. No ownership or licensing rights over third-party materials are claimed.
+
+The application is not intended for commercial distribution or release on the App Store.
+
 ## Run in Xcode
 
 Requires macOS, Xcode 15 or later, and an iOS 17+ simulator or iPhone. A recent Xcode version is recommended.
