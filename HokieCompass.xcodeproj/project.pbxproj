@@ -1,0 +1,689 @@
+// !$*UTF8*$!
+{
+  "archiveVersion" = 1;
+  "classes" = {
+  };
+  "objectVersion" = 56;
+  "objects" = {
+    "233D03993107308EDBE848E4" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "ContentView.swift";
+      "sourceTree" = "<group>";
+    };
+    "89C7600AC6FC7AB93624D21B" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "233D03993107308EDBE848E4";
+    };
+    "DB867ECE2E436845B7A93ACC" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "VTCompassApp.swift";
+      "sourceTree" = "<group>";
+    };
+    "AB61A6784A192ABA011AA922" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "DB867ECE2E436845B7A93ACC";
+    };
+    "1C48CE29E4E135EE62951B22" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "233D03993107308EDBE848E4",
+        "DB867ECE2E436845B7A93ACC",
+      );
+      "path" = "App";
+      "sourceTree" = "<group>";
+    };
+    "A411993B94A6BDF03294289C" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "BuildingRow.swift";
+      "sourceTree" = "<group>";
+    };
+    "3E275DF401DF140D38F8A51F" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "A411993B94A6BDF03294289C";
+    };
+    "407D6F53DC2E51DAC381402E" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "BuildingThumbnail.swift";
+      "sourceTree" = "<group>";
+    };
+    "92D8A303A24B4BF13B9E1AF7" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "407D6F53DC2E51DAC381402E";
+    };
+    "C972DCAAC03AF7528A926AAB" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "CompassView.swift";
+      "sourceTree" = "<group>";
+    };
+    "53432333071D6E758B99F6CA" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "C972DCAAC03AF7528A926AAB";
+    };
+    "02189AB16A1DB2ADEC6D80CC" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "Theme.swift";
+      "sourceTree" = "<group>";
+    };
+    "E0018407E67745FAAC6CD65D" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "02189AB16A1DB2ADEC6D80CC";
+    };
+    "54FE5E34995DE10F87DF7B85" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "A411993B94A6BDF03294289C",
+        "407D6F53DC2E51DAC381402E",
+        "C972DCAAC03AF7528A926AAB",
+        "02189AB16A1DB2ADEC6D80CC",
+      );
+      "path" = "Components";
+      "sourceTree" = "<group>";
+    };
+    "DD9B18F3D58E23DE1370CF4B" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "AppPreferences.swift";
+      "sourceTree" = "<group>";
+    };
+    "816B86C1E4C4470E6C872518" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "DD9B18F3D58E23DE1370CF4B";
+    };
+    "BE15139FD4847E1A91DF583F" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "Building.swift";
+      "sourceTree" = "<group>";
+    };
+    "942FB24C0E071E30F4A9F6DB" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "BE15139FD4847E1A91DF583F";
+    };
+    "2674DE6590F5696E6205B66F" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "BuildingData.swift";
+      "sourceTree" = "<group>";
+    };
+    "A0AD94D38D39B9DFF5A0A1AF" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "2674DE6590F5696E6205B66F";
+    };
+    "A799D47C45A8B02D8AC0F7B5" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "CampusPhotos.swift";
+      "sourceTree" = "<group>";
+    };
+    "7A1AACD648B845CACA1167DB" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "A799D47C45A8B02D8AC0F7B5";
+    };
+    "BF657CFE8769AAE6C0570C29" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "DD9B18F3D58E23DE1370CF4B",
+        "BE15139FD4847E1A91DF583F",
+        "2674DE6590F5696E6205B66F",
+        "A799D47C45A8B02D8AC0F7B5",
+      );
+      "path" = "Models";
+      "sourceTree" = "<group>";
+    };
+    "6B5ACAB5B88232C0B1D924F5" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "AppNavigation.swift";
+      "sourceTree" = "<group>";
+    };
+    "6763EDD825588BAC85144818" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "6B5ACAB5B88232C0B1D924F5";
+    };
+    "6F605BEFD6A19203C319AC76" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "FavoritesManager.swift";
+      "sourceTree" = "<group>";
+    };
+    "871995BF34085C3B6E717970" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "6F605BEFD6A19203C319AC76";
+    };
+    "F53BAF7DAAD8F13460114AFB" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "LocationManager.swift";
+      "sourceTree" = "<group>";
+    };
+    "F86B95AE59443FAEA1FB426F" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "F53BAF7DAAD8F13460114AFB";
+    };
+    "37E76E1E1969E65E7C11D334" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "LocationMath.swift";
+      "sourceTree" = "<group>";
+    };
+    "2FAE6670ED4D32D2B4624999" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "37E76E1E1969E65E7C11D334";
+    };
+    "CDD8157FAC27D4C78DCEEC1A" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "RoutePlanner.swift";
+      "sourceTree" = "<group>";
+    };
+    "349089E3304BCF4F953FFB5F" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "CDD8157FAC27D4C78DCEEC1A";
+    };
+    "6EE67047A4B2648DDBB08231" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "6B5ACAB5B88232C0B1D924F5",
+        "6F605BEFD6A19203C319AC76",
+        "F53BAF7DAAD8F13460114AFB",
+        "37E76E1E1969E65E7C11D334",
+        "CDD8157FAC27D4C78DCEEC1A",
+      );
+      "path" = "Services";
+      "sourceTree" = "<group>";
+    };
+    "A4D4F7C682E159642A51294C" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "BuildingDetailView.swift";
+      "sourceTree" = "<group>";
+    };
+    "3DA8AC17AC6C122705040CDA" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "A4D4F7C682E159642A51294C";
+    };
+    "1FDCD084120889E43BE9D65B" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "CampusMapView.swift";
+      "sourceTree" = "<group>";
+    };
+    "C1D3557488122E0CA52729E4" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "1FDCD084120889E43BE9D65B";
+    };
+    "03B22238D35295F0D26B12E9" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "ExploreView.swift";
+      "sourceTree" = "<group>";
+    };
+    "0AC3D926B69E974B7A56FD22" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "03B22238D35295F0D26B12E9";
+    };
+    "85722A44F1491CF4965DAFD4" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "FavoritesView.swift";
+      "sourceTree" = "<group>";
+    };
+    "36DF3B1A373A2AC01E607380" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "85722A44F1491CF4965DAFD4";
+    };
+    "8D872477BE3236983A0BDA67" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "HomeView.swift";
+      "sourceTree" = "<group>";
+    };
+    "8D3E98BD70C737AADA346B93" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "8D872477BE3236983A0BDA67";
+    };
+    "76295BFA70A171123CE8A741" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "PhotoCreditsView.swift";
+      "sourceTree" = "<group>";
+    };
+    "332634DEE04743D7042BF19D" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "76295BFA70A171123CE8A741";
+    };
+    "A13454B338E2D0954720C2F9" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "SettingsView.swift";
+      "sourceTree" = "<group>";
+    };
+    "8D8B2DE73FDE3D090B7BF3A9" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "A13454B338E2D0954720C2F9";
+    };
+    "58492F208780FA5EF3807E8F" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "A4D4F7C682E159642A51294C",
+        "1FDCD084120889E43BE9D65B",
+        "03B22238D35295F0D26B12E9",
+        "85722A44F1491CF4965DAFD4",
+        "8D872477BE3236983A0BDA67",
+        "76295BFA70A171123CE8A741",
+        "A13454B338E2D0954720C2F9",
+      );
+      "path" = "Views";
+      "sourceTree" = "<group>";
+    };
+    "A9012353AFD6A66EB75D4BE2" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "1C48CE29E4E135EE62951B22",
+        "54FE5E34995DE10F87DF7B85",
+        "BF657CFE8769AAE6C0570C29",
+        "6EE67047A4B2648DDBB08231",
+        "58492F208780FA5EF3807E8F",
+      );
+      "path" = "Sources";
+      "sourceTree" = "<group>";
+    };
+    "69E1CE80079F04021AB3A030" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "folder.assetcatalog";
+      "path" = "Assets.xcassets";
+      "sourceTree" = "<group>";
+    };
+    "FB90684E69A6C96ED866993E" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "69E1CE80079F04021AB3A030";
+    };
+    "A024F06580C79B7582C3806A" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "69E1CE80079F04021AB3A030",
+      );
+      "path" = "Resources";
+      "sourceTree" = "<group>";
+    };
+    "7CE918AE3C3D0BFB9985A223" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "BuildingDataTests.swift";
+      "sourceTree" = "<group>";
+    };
+    "1DE34ADA577392DDEE002CA2" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "7CE918AE3C3D0BFB9985A223";
+    };
+    "DD05E5AC5DD90584E393BA45" = {
+      "isa" = "PBXFileReference";
+      "lastKnownFileType" = "sourcecode.swift";
+      "path" = "LocationMathTests.swift";
+      "sourceTree" = "<group>";
+    };
+    "B3029943DA00C4C3ACA3093B" = {
+      "isa" = "PBXBuildFile";
+      "fileRef" = "DD05E5AC5DD90584E393BA45";
+    };
+    "156052F04525D0F710673CF0" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "7CE918AE3C3D0BFB9985A223",
+        "DD05E5AC5DD90584E393BA45",
+      );
+      "path" = "Tests";
+      "sourceTree" = "<group>";
+    };
+    "B6CDB6E5D160E013280D3C68" = {
+      "isa" = "PBXFileReference";
+      "explicitFileType" = "wrapper.application";
+      "includeInIndex" = 0;
+      "path" = "HokieCompass.app";
+      "sourceTree" = "BUILT_PRODUCTS_DIR";
+    };
+    "A8D8270AA6DB8732282C9541" = {
+      "isa" = "PBXFileReference";
+      "explicitFileType" = "wrapper.cfbundle";
+      "includeInIndex" = 0;
+      "path" = "HokieCompassTests.xctest";
+      "sourceTree" = "BUILT_PRODUCTS_DIR";
+    };
+    "5151B46607EBC8890D8DFCC2" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "B6CDB6E5D160E013280D3C68",
+        "A8D8270AA6DB8732282C9541",
+      );
+      "name" = "Products";
+      "sourceTree" = "<group>";
+    };
+    "ADCF10F76EBF2A74473E9DC4" = {
+      "isa" = "PBXGroup";
+      "children" = (
+        "A9012353AFD6A66EB75D4BE2",
+        "A024F06580C79B7582C3806A",
+        "156052F04525D0F710673CF0",
+        "5151B46607EBC8890D8DFCC2",
+      );
+      "sourceTree" = "<group>";
+    };
+    "D7FDE3A15F5D8A309D2F1B09" = {
+      "isa" = "PBXSourcesBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = (
+        "89C7600AC6FC7AB93624D21B",
+        "AB61A6784A192ABA011AA922",
+        "3E275DF401DF140D38F8A51F",
+        "92D8A303A24B4BF13B9E1AF7",
+        "53432333071D6E758B99F6CA",
+        "E0018407E67745FAAC6CD65D",
+        "816B86C1E4C4470E6C872518",
+        "942FB24C0E071E30F4A9F6DB",
+        "A0AD94D38D39B9DFF5A0A1AF",
+        "7A1AACD648B845CACA1167DB",
+        "6763EDD825588BAC85144818",
+        "871995BF34085C3B6E717970",
+        "F86B95AE59443FAEA1FB426F",
+        "2FAE6670ED4D32D2B4624999",
+        "349089E3304BCF4F953FFB5F",
+        "3DA8AC17AC6C122705040CDA",
+        "C1D3557488122E0CA52729E4",
+        "0AC3D926B69E974B7A56FD22",
+        "36DF3B1A373A2AC01E607380",
+        "8D3E98BD70C737AADA346B93",
+        "332634DEE04743D7042BF19D",
+        "8D8B2DE73FDE3D090B7BF3A9",
+      );
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "33D4DB7ABCB439682E66300C" = {
+      "isa" = "PBXFrameworksBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = (
+      );
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "31B11E31C793B81C2C833089" = {
+      "isa" = "PBXResourcesBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = (
+        "FB90684E69A6C96ED866993E",
+      );
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "D47BE7DD88CD68BD551CDE24" = {
+      "isa" = "PBXSourcesBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = (
+        "1DE34ADA577392DDEE002CA2",
+        "B3029943DA00C4C3ACA3093B",
+      );
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "43A43A1038518C084D5BD3E5" = {
+      "isa" = "PBXFrameworksBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = (
+      );
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "3A0CA7A2913DCDB3374FE481" = {
+      "isa" = "PBXResourcesBuildPhase";
+      "buildActionMask" = 2147483647;
+      "files" = (
+      );
+      "runOnlyForDeploymentPostprocessing" = 0;
+    };
+    "877A6BA951A2EA0025A2ABE8" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "ALWAYS_SEARCH_USER_PATHS" = "NO";
+        "CLANG_ENABLE_MODULES" = "YES";
+        "CLANG_ENABLE_OBJC_ARC" = "YES";
+        "SDKROOT" = "iphoneos";
+        "IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+        "SWIFT_VERSION" = "5.0";
+        "DEBUG_INFORMATION_FORMAT" = "dwarf";
+        "ENABLE_TESTABILITY" = "YES";
+        "SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+        "SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG";
+        "ONLY_ACTIVE_ARCH" = "YES";
+      };
+      "name" = "Debug";
+    };
+    "959134B361DD7E21ADEA3164" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "ALWAYS_SEARCH_USER_PATHS" = "NO";
+        "CLANG_ENABLE_MODULES" = "YES";
+        "CLANG_ENABLE_OBJC_ARC" = "YES";
+        "SDKROOT" = "iphoneos";
+        "IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+        "SWIFT_VERSION" = "5.0";
+        "DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+        "ENABLE_TESTABILITY" = "NO";
+        "SWIFT_OPTIMIZATION_LEVEL" = "-O";
+        "SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "";
+        "ONLY_ACTIVE_ARCH" = "NO";
+      };
+      "name" = "Release";
+    };
+    "12D04D787E90C9B967248BFD" = {
+      "isa" = "XCConfigurationList";
+      "buildConfigurations" = (
+        "877A6BA951A2EA0025A2ABE8",
+        "959134B361DD7E21ADEA3164",
+      );
+      "defaultConfigurationIsVisible" = 0;
+      "defaultConfigurationName" = "Release";
+    };
+    "3CF6A4F2E05B3AAE7E2CBFEE" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "CODE_SIGN_STYLE" = "Automatic";
+        "CURRENT_PROJECT_VERSION" = "1";
+        "MARKETING_VERSION" = "2.0";
+        "GENERATE_INFOPLIST_FILE" = "YES";
+        "IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+        "SWIFT_VERSION" = "5.0";
+        "TARGETED_DEVICE_FAMILY" = "1,2";
+        "SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+        "PRODUCT_NAME" = "$(TARGET_NAME)";
+        "PRODUCT_BUNDLE_IDENTIFIER" = "com.sandhyabontu.HokieCompass";
+        "INFOPLIST_KEY_CFBundleDisplayName" = "HokieCompass";
+        "INFOPLIST_KEY_NSLocationWhenInUseUsageDescription" = "HokieCompass uses your location to calculate distance, show nearby campus buildings, and preview walking routes.";
+        "INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+        "INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+        "ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+        "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+        "LD_RUNPATH_SEARCH_PATHS" = (
+          "$(inherited)",
+          "@executable_path/Frameworks",
+        );
+      };
+      "name" = "Debug";
+    };
+    "23FB2CAEB38545C3793097DD" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "CODE_SIGN_STYLE" = "Automatic";
+        "CURRENT_PROJECT_VERSION" = "1";
+        "MARKETING_VERSION" = "2.0";
+        "GENERATE_INFOPLIST_FILE" = "YES";
+        "IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+        "SWIFT_VERSION" = "5.0";
+        "TARGETED_DEVICE_FAMILY" = "1,2";
+        "SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+        "PRODUCT_NAME" = "$(TARGET_NAME)";
+        "PRODUCT_BUNDLE_IDENTIFIER" = "com.sandhyabontu.HokieCompass";
+        "INFOPLIST_KEY_CFBundleDisplayName" = "HokieCompass";
+        "INFOPLIST_KEY_NSLocationWhenInUseUsageDescription" = "HokieCompass uses your location to calculate distance, show nearby campus buildings, and preview walking routes.";
+        "INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+        "INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+        "ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+        "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME" = "AccentColor";
+        "LD_RUNPATH_SEARCH_PATHS" = (
+          "$(inherited)",
+          "@executable_path/Frameworks",
+        );
+      };
+      "name" = "Release";
+    };
+    "32995943DE67267A65D32CA9" = {
+      "isa" = "XCConfigurationList";
+      "buildConfigurations" = (
+        "3CF6A4F2E05B3AAE7E2CBFEE",
+        "23FB2CAEB38545C3793097DD",
+      );
+      "defaultConfigurationIsVisible" = 0;
+      "defaultConfigurationName" = "Release";
+    };
+    "E2657B9FA91DD4A55652006F" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "CODE_SIGN_STYLE" = "Automatic";
+        "CURRENT_PROJECT_VERSION" = "1";
+        "MARKETING_VERSION" = "2.0";
+        "GENERATE_INFOPLIST_FILE" = "YES";
+        "IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+        "SWIFT_VERSION" = "5.0";
+        "TARGETED_DEVICE_FAMILY" = "1,2";
+        "SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+        "PRODUCT_NAME" = "$(TARGET_NAME)";
+        "PRODUCT_BUNDLE_IDENTIFIER" = "com.sandhyabontu.HokieCompassTests";
+        "BUNDLE_LOADER" = "$(TEST_HOST)";
+        "TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/HokieCompass.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HokieCompass";
+        "LD_RUNPATH_SEARCH_PATHS" = (
+          "$(inherited)",
+          "@executable_path/Frameworks",
+          "@loader_path/Frameworks",
+        );
+      };
+      "name" = "Debug";
+    };
+    "B4343C19535B18410503AED7" = {
+      "isa" = "XCBuildConfiguration";
+      "buildSettings" = {
+        "CODE_SIGN_STYLE" = "Automatic";
+        "CURRENT_PROJECT_VERSION" = "1";
+        "MARKETING_VERSION" = "2.0";
+        "GENERATE_INFOPLIST_FILE" = "YES";
+        "IPHONEOS_DEPLOYMENT_TARGET" = "17.0";
+        "SWIFT_VERSION" = "5.0";
+        "TARGETED_DEVICE_FAMILY" = "1,2";
+        "SUPPORTED_PLATFORMS" = "iphoneos iphonesimulator";
+        "PRODUCT_NAME" = "$(TARGET_NAME)";
+        "PRODUCT_BUNDLE_IDENTIFIER" = "com.sandhyabontu.HokieCompassTests";
+        "BUNDLE_LOADER" = "$(TEST_HOST)";
+        "TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/HokieCompass.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HokieCompass";
+        "LD_RUNPATH_SEARCH_PATHS" = (
+          "$(inherited)",
+          "@executable_path/Frameworks",
+          "@loader_path/Frameworks",
+        );
+      };
+      "name" = "Release";
+    };
+    "6137A6F58D979B3DA500C290" = {
+      "isa" = "XCConfigurationList";
+      "buildConfigurations" = (
+        "E2657B9FA91DD4A55652006F",
+        "B4343C19535B18410503AED7",
+      );
+      "defaultConfigurationIsVisible" = 0;
+      "defaultConfigurationName" = "Release";
+    };
+    "29C7B681C8D62CBAC94D51C0" = {
+      "isa" = "PBXNativeTarget";
+      "buildConfigurationList" = "32995943DE67267A65D32CA9";
+      "buildPhases" = (
+        "D7FDE3A15F5D8A309D2F1B09",
+        "33D4DB7ABCB439682E66300C",
+        "31B11E31C793B81C2C833089",
+      );
+      "buildRules" = (
+      );
+      "dependencies" = (
+      );
+      "name" = "HokieCompass";
+      "productName" = "HokieCompass";
+      "productReference" = "B6CDB6E5D160E013280D3C68";
+      "productType" = "com.apple.product-type.application";
+    };
+    "D36D33020B6BB89396BD1B34" = {
+      "isa" = "PBXContainerItemProxy";
+      "containerPortal" = "98F54143AB4E86B28C3AFEE0";
+      "proxyType" = 1;
+      "remoteGlobalIDString" = "29C7B681C8D62CBAC94D51C0";
+      "remoteInfo" = "HokieCompass";
+    };
+    "121F178636F633006383348C" = {
+      "isa" = "PBXTargetDependency";
+      "target" = "29C7B681C8D62CBAC94D51C0";
+      "targetProxy" = "D36D33020B6BB89396BD1B34";
+    };
+    "7EC8F98B7A265120217712DE" = {
+      "isa" = "PBXNativeTarget";
+      "buildConfigurationList" = "6137A6F58D979B3DA500C290";
+      "buildPhases" = (
+        "D47BE7DD88CD68BD551CDE24",
+        "43A43A1038518C084D5BD3E5",
+        "3A0CA7A2913DCDB3374FE481",
+      );
+      "buildRules" = (
+      );
+      "dependencies" = (
+        "121F178636F633006383348C",
+      );
+      "name" = "HokieCompassTests";
+      "productName" = "HokieCompassTests";
+      "productReference" = "A8D8270AA6DB8732282C9541";
+      "productType" = "com.apple.product-type.bundle.unit-test";
+    };
+    "98F54143AB4E86B28C3AFEE0" = {
+      "isa" = "PBXProject";
+      "attributes" = {
+        "BuildIndependentTargetsInParallel" = "YES";
+        "LastSwiftUpdateCheck" = "1500";
+        "LastUpgradeCheck" = "1500";
+        "TargetAttributes" = {
+          "29C7B681C8D62CBAC94D51C0" = {
+            "CreatedOnToolsVersion" = "15.0";
+          };
+          "7EC8F98B7A265120217712DE" = {
+            "CreatedOnToolsVersion" = "15.0";
+            "TestTargetID" = "29C7B681C8D62CBAC94D51C0";
+          };
+        };
+      };
+      "buildConfigurationList" = "12D04D787E90C9B967248BFD";
+      "compatibilityVersion" = "Xcode 14.0";
+      "developmentRegion" = "en";
+      "hasScannedForEncodings" = 0;
+      "knownRegions" = (
+        "en",
+        "Base",
+      );
+      "mainGroup" = "ADCF10F76EBF2A74473E9DC4";
+      "productRefGroup" = "5151B46607EBC8890D8DFCC2";
+      "projectDirPath" = "";
+      "projectRoot" = "";
+      "targets" = (
+        "29C7B681C8D62CBAC94D51C0",
+        "7EC8F98B7A265120217712DE",
+      );
+    };
+  };
+  "rootObject" = "98F54143AB4E86B28C3AFEE0";
+}

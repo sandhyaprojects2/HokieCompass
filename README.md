@@ -1,86 +1,60 @@
 # HokieCompass
 
-A native iOS campus navigation app for Virginia Tech, built with SwiftUI and CoreLocation. HokieCompass helps students and visitors find campus buildings, see how far away they are, and orient themselves using a live directional compass.
+HokieCompass is a native iOS campus navigation application built with Swift, SwiftUI, CoreLocation and MapKit for Virginia Tech students and visitors.
+
+Search a campus destination, check distance, follow a live geographic compass, or preview an Apple Maps walking route. Save favorite buildings for quick access and customize your distance units and appearance.
 
 ## Features
 
-- **Explore:** Search and filter campus destinations by name, category, and aliases.
-- **Live compass:** Use the device's location and heading to point toward a selected destination, with directional feedback and nearby-arrival detection.
-- **Distance and walking time:** Calculate straight-line distance and estimate walking time based on an average walking speed.
-- **Building details:** Display destination information, coordinates, and building photos when available.
-- **Favorites:** Save frequently visited destinations locally and retain them across app launches.
-- **Location handling:** Handle denied location permissions, unavailable heading data, missing images, and approximate destination coordinates.
+- **Home:** shortcuts, nearby destinations, favorites, and recently viewed buildings.
+- **Explore:** categorized campus directory with multi-word searches, former names and aliases.
+- **Map:** interactive building pins, user-location recentering, search, walking-route polylines, route distance, ETA, and route step previews.
+- **Compass:** device heading, true-north destination bearing, straight-line distance, estimated walking time, and proximity guidance.
+- **Favorites:** persistent local favorites via UserDefaults.
+- **Settings:** imperial/metric distance units, system/light/dark appearance, location access, history controls, and photo credits.
+- **Campus photography:** 88 full-color photographs covering every campus destination, bundled as local Xcode assets for offline browsing, with source links.
+- **Privacy:** location updates stop when the application enters the background; Apple Maps receives a start and destination coordinate when a user requests a route. No account or custom backend is required.
 
-## Technology stack
+## Run in Xcode
 
-| Technology | Purpose |
-| --- | --- |
-| Swift | Application logic and data models |
-| SwiftUI | Native interfaces and reusable views |
-| CoreLocation | Location updates, device heading, and GPS permissions |
-| UIKit | Supporting iOS integrations |
-| UserDefaults | Local persistence of favorite destinations |
-| Xcode | Development and device testing |
+Requires macOS, Xcode 15 or later, and an iOS 17+ simulator or iPhone. A recent Xcode version is recommended.
 
-The application runs locally without a backend, external accounts, or third-party dependencies.
+1. Open `HokieCompass.xcodeproj`.
+2. Select the shared **HokieCompass** scheme and an iOS 17+ simulator.
+3. Press **Command-R** to run. Use Xcode's simulated location options to test distance and map functionality; the physical compass requires an iPhone.
+4. For a physical iPhone, select an Apple development team under **Signing & Capabilities** and use a unique bundle identifier if Xcode requests one.
 
-## How navigation works
-
-1. A user selects a destination from the campus directory.
-2. CoreLocation provides the current location and available device heading.
-3. The navigation logic calculates distance and geographic bearing to the destination.
-4. The difference between the bearing and device heading determines the compass arrow's rotation.
-5. The compass updates as the user moves or rotates the device; angle wraparound is handled to avoid unnecessary full-circle rotations.
-
-Walking time is an estimate, not a route calculation. The compass points directly toward a destination rather than providing turn-by-turn pedestrian directions.
+The target config includes a location usage description and a complete asset catalog. No CocoaPods, Swift packages, API key, or source-file import steps are required.
 
 ## Architecture
 
-| Component | Responsibility |
+| Path | Responsibility |
 | --- | --- |
-| `Building.swift`, `BuildingData.swift` | Destination model, categories, coordinates, aliases, and search data |
-| `LocationManager.swift` | Location authorization, position, and heading updates |
-| `LocationMath.swift` | Distance, bearing, angle normalization, and walking-time calculations |
-| `FavoritesManager.swift` | Persistent storage of saved destinations |
-| `ExploreView.swift`, `FavoritesView.swift` | Campus browsing and favorite destinations |
-| `BuildingDetailView.swift`, `CompassView.swift` | Destination information and directional navigation |
-| `BuildingRow.swift`, `BuildingThumbnail.swift`, `Theme.swift` | Reusable interface components and styling |
-| `ContentView.swift`, `VTCompassApp.swift` | App navigation and entry point |
+| `Sources/App` | App lifecycle, five-tab navigation, shared environment objects |
+| `Sources/Models` | Campus records, preferences, photos and search |
+| `Sources/Services` | GPS, compass math, favorites, recent history, MapKit routing |
+| `Sources/Views` | Home, Explore, Map, Favorites, Settings and building details |
+| `Sources/Components` | Reusable building rows, photo views, compass and theme |
+| `Resources` | Xcode asset catalog, 88 campus photographs and original app icon |
+| `Tests` | XCTest cases for angle math, bearings, units, data, search and persistence |
+| `Docs` | Photo credits and coordinate provenance |
 
-## Getting started
+## Testing
 
-### Requirements
+Select the **HokieCompass** scheme and an iOS simulator in Xcode, then press **Command-U**. The test suite covers compass angle wraparound, cardinal bearings, distance and walking-time formatting, destination identities, categories, aliases, bundled photo coverage, and isolated favorites persistence.
 
-- macOS and Xcode
-- iOS 16 or later
-- An iOS Simulator or physical iPhone (recommended for compass testing)
+Manual verification:
+- Search a building, change filters, add a favorite, and relaunch.
+- Switch between metric and imperial units and between appearances.
+- Select a map pin, request a walking route, and examine the route steps.
+- Deny location permission and confirm browsing remains available.
+- Navigate between details and Map; confirm location remains available and no stale route persists.
+- On a physical iPhone, confirm live heading and proximity behavior as you rotate or walk.
+- Test dynamic text sizes, VoiceOver, and reduced motion.
 
-### Setup
+## Limitations
 
-This repository currently contains the Swift source files rather than a complete Xcode project.
+MapKit route previews require network coverage and a recent usable location. This app does not automatically reroute or provide live turn-by-turn instructions. The compass points in a straight line, not around obstructions; follow walkways and local signs. Approximate destinations are flagged and blocked from walking routing until their coordinates are confirmed. The directory is curated rather than exhaustive; supplied coordinates were not universally re-audited. Campus photographs are bundled with this educational project for offline browsing. Some photos may predate renovations; original source links are included in the photo credits. Photo redistribution rights have not been verified; obtain permission or substitute your own photographs before public distribution.
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/sandhyaprojects2/HokieCompass.git
-   ```
-
-2. Create an iOS App project in Xcode using Swift and SwiftUI.
-3. Import the Swift files from this repository. Use `VTCompassApp.swift` as the sole `@main` entry point and remove the generated duplicate app entry point and views as needed.
-4. Under the app target's Info settings, add `NSLocationWhenInUseUsageDescription` with a message explaining why location access is needed.
-5. Optionally add matching building images to `Assets.xcassets`. If an image is missing, the app uses a fallback icon.
-6. Select an iPhone or simulator, configure signing if necessary, and build and run.
-
-### Manual testing
-
-- Search for a building and filter by category.
-- Add a favorite, relaunch the app, and verify it remains saved.
-- Deny location access and confirm the app still displays its browsing interface.
-- On a physical iPhone, select a destination and rotate the device to check compass behavior.
-- Verify approximate coordinate warnings and missing-image fallbacks.
-
-## Current limitations and roadmap
-
-Some coordinates are approximate, and building photos are not bundled in this source-only repository. Straight-line walking-time estimates do not account for sidewalks or obstacles. Live device heading requires a compatible physical device; the simulator does not replicate all magnetometer behavior.
-
-Planned improvements include a complete Xcode project, automated navigation tests, a MapKit campus map, pedestrian routing, verified coordinates, and expanded accessibility support.
+- [Campus coordinate sources and caveats](Docs/CAMPUS_DATA.md)
+- [Photo credits and licenses](Docs/PHOTO_CREDITS.md)
